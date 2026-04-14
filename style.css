@@ -1,0 +1,1777 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+.home{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url(../imegas/WhatsApp\ Image\ 2026-03-10\ at\ 10.51.25\ PM.jpeg\ 9.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.overlow{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0, 0, 0,0.5);
+}
+.parent{
+ text-align: center;
+margin-top: 35%;
+margin-left: 50%;
+transform: translate(-50%,-50%);
+}
+.parent  h2{
+    margin-top: 20px;
+    margin-bottom:30px;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    line-height: 20px;
+    text-transform: uppercase;
+}
+.parent  p{
+    color: rgb(253, 241, 241);
+    font-size: 12px;
+    line-height: 12px;
+}
+.button2 {
+    width: 90px;
+    height: 35px;
+    background-color: blueviolet;
+    color: aliceblue;
+    margin-top: 22px;
+    margin-left: 9px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.button1{
+ width: 90px;
+    height: 35px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    margin-top: 22px;
+    margin-left: 22px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.button2:hover{
+    opacity: 0.6;
+}
+.button1:hover{
+    opacity: 0.6;
+}
+/* ///secion1/////////////////////////////////////////////////////////////////////// */
+ .header{
+    position: relative;
+    top: 0;
+    width: 100%;
+    height: 55px;
+    background-color: blueviolet;
+    position: fixed;
+    z-index: 300;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header  img{
+    height: 55px;
+    border-radius:25px;
+}
+.input1{
+    float:right;
+    margin-left: -600px; 
+    height: 25px;
+    border-radius: 15px;
+    padding:5px 10px;
+    border: none;
+}
+.nav-links{
+    display: flex;
+    gap: 25px;
+}
+.header .header-list0 {
+    float: right;
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 15px;
+    font-weight: bold;
+     margin-right:12px;   
+    position: relative; 
+    white-space: nowrap;  
+    transition: color 1s ease-in-out; 
+}
+.header .header-list0:hover {
+    color: rgb(255, 255, 255);        
+}
+.header .header-list0::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 4px;
+    background-color:blue;
+    transition: 1s;
+    border-radius: 3px;
+}
+.header .header-list0:hover::after {
+    width: 100%;
+} 
+/* header////////////////////////////////////////////////////////////////// */
+
+ /* //blog///////////////////////////////////////////////////////////////////////////////// */
+ .blog-item{
+position:relative;
+display:inline-block;
+}
+.header-blog{
+    padding: 14px;
+    color: rgb(19, 16, 22);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize
+}
+ .header-blog{          
+position:absolute;
+top:30px;
+left:0;
+background:rgb(255, 255, 255);
+width:160px;
+height: 150px;
+border-radius:10px;
+opacity:0;
+visibility:hidden;
+transition:1s;
+}
+.blog-item:hover .header-blog{
+opacity:1;
+visibility:visible;
+
+}
+.header-blog h3,
+.header-blog h4 {
+  position: relative;
+  margin: 0;
+  padding: 5px 5px;
+  text-decoration: none;
+}
+.header-blog h3::after,
+.header-blog h4::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 1px;
+  width: 0%;
+  height: 3px;
+  background: blueviolet;
+  transition: 1s ease;
+}
+.header-blog h3:hover::after,
+.header-blog h4:hover::after {
+  width: 100%;
+}
+ /* header//////////////////////////////////////////////////////////////////////////// */
+ /* // secion2////////////////////////////////////////////////////////////////////////////////////// */
+ .web-titel4{
+    text-align: center;
+    color: black;
+    font-size: 40px;
+    text-transform: capitalize;
+    font-style: italic;
+ }
+ .web-d1{
+    margin: auto;
+    width: 110px;
+    height: 2px;
+    background-color:blueviolet;
+    border-radius: 3px;
+ }
+ .conteinar{
+    width: 90%;
+    margin: auto;
+ }
+ .web-parent{
+    overflow: auto;
+ }
+ .fully{
+    float: left;
+    position: relative;
+    text-align: center;
+    margin-top: 120px;
+    margin-left: 50px;
+    width: 350px;
+    height: 250px;
+    background-color: rgb(255, 255, 255);
+    border:3px solid blueviolet;
+    border-radius: 8px;
+    z-index: 5;
+    position: relative;
+ } 
+.fully-parent{
+    position: absolute;
+    z-index: 1;
+}
+ .i2{
+    padding-top:18px;
+    font-size: 22px;
+    color: blueviolet;
+ }
+ .fully-h2{
+    padding-top:18px ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+.fully-p1{
+    padding-top: 18px;
+    font-style: italic;
+    color: rgb(98, 98, 98);
+    text-transform: capitalize;
+}
+.fully-button1{
+    display: block;
+    margin: auto;
+    color: blueviolet;
+    font-weight: bold;
+    cursor: pointer;
+}
+.fully-button2{
+    color: blueviolet;
+    font-weight: bold;
+    cursor: pointer;
+}
+ .fully::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(138, 43, 226);
+    opacity:1;
+}
+.fully:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+} 
+.fully:hover  .fully-h2{
+    color: #ffffff;
+    transition: 1.5s;
+}
+.fully:hover  .fully-p1{
+    color: #000000;
+    transition: 1.5s;
+}
+.fully:hover  .fully-button1{
+    color: #ffffff;
+    transition: 1.5s;
+}
+.fully:hover  .fully-button2{
+    color: #ffffff;
+    transition: 1.5s;
+}
+.fully:hover  .fully-parent   i{
+    color: #ffffff;
+    transition: 2s;
+}
+
+/* //////////////////////////////////////////////////////////////////////// */
+.fully2{
+    margin-left: 100px;
+    float: left;
+    position: relative;
+    text-align: center;
+    margin-top: 120px;
+    width: 350px;
+    height: 250px;
+    background-color: rgb(255, 255, 255);
+    border:3px solid blueviolet;
+    border-radius: 8px;
+    position:relative
+ }
+ .fully-parent{
+    position: absolute;
+    z-index: 1;
+}
+.fully-parent   .fully-a4{
+    margin-top: 30px;
+}
+
+ .i3{
+    padding-top:18px;
+    font-size: 22px;
+    color: blueviolet;
+ }
+ .fully-h3{
+    padding-top:18px ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+ .fully-p2{
+    padding-top: 18px;
+    font-style: italic;
+    color: rgb(98, 98, 98);
+    text-transform: capitalize;
+}
+.fully-button2{
+    display: block;
+    margin: auto;
+    margin-top:30px;
+    color: blueviolet;
+    font-weight: bold;
+    cursor: pointer;
+}
+.fully-button3{
+    color: blueviolet;
+    font-weight: bold;
+    cursor: pointer;
+}
+.fully2::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    right: 0;
+    background-color: rgb(138, 43,226);
+    opacity: 1;
+}
+.fully2:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+}
+.fully2:hover  .fully-h3{
+    color: #ffffff;
+    transition: 1.5s;
+}
+.fully2:hover  .fully-p2{
+    color: #000000;
+    transition: 1.5s;
+}
+.fully2:hover  .fully-button3{
+    color: #ffffff;
+    transition: 1.5s;
+}
+.fully2:hover  .fully-button4{
+    color: #ffffff;
+    transition: 1.5s;
+}
+.fully2:hover  .fully-parent   .i3{
+    color: #ffffff;
+    transition: 2s;
+}
+/* ///////////////////////////////////////////////////////////////////////////////////// */
+.fully3{
+    margin-left: 100px;
+    float: left;
+    position: relative;
+    text-align: center;
+    margin-top: 120px;
+    width: 350px;
+    height: 250px;
+    background-color: rgb(255, 255, 255);
+    border:3px solid blueviolet;
+    border-radius: 8px;
+    position: relative;
+ }
+ .fully-parent{
+    position: absolute;
+    z-index: 1;
+}
+ .i4{
+    padding-top:18px;
+    font-size: 22px;
+    color: blueviolet;
+ }
+ .fully-h4{
+    padding-top:18px ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+ .fully-p3{
+    padding-top: 18px;
+    font-style: italic;
+    color: rgb(98, 98, 98);
+    text-transform: capitalize;
+}
+.fully-button4{
+    display: block;
+    margin: auto;
+    margin-bottom: 30px;
+    color: blueviolet;
+    font-weight: bold;
+    cursor: pointer;
+}
+.fully-button5{
+    color: blueviolet;
+    font-weight: bold;
+    cursor: pointer;
+}
+.fully3::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(138, 43,226);
+    opacity:1;
+}
+.fully3:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+}
+.fully3:hover  .fully-h4{
+    color: #ffffff;
+    transition: 1.5s;
+}
+.fully3:hover  .fully-p3{
+    color: #000000;
+    transition: 1.5s;
+}
+.fully3:hover  .fully-button4{
+    color: #ffffff;
+    transition: 1.5s;
+}
+.fully3:hover  .fully-button5{
+    color: #ffffff;
+    transition: 1.5s;
+}
+.fully3:hover  .fully-parent   .i4{
+    color: #ffffff;
+    transition: 2s;
+}
+/* section 3 /////////////////////////////////////////////////////////////*/
+.big-home{
+    overflow: auto;
+    margin-top:200px;
+    width: 100%;
+    height:700px;
+    background-color: rgb(138, 43, 226,0.4);
+}
+.parent-home{
+    width:280px;
+    height:87px;
+    margin: auto;
+}
+.parent-home span{
+    display: block;
+    width: 100px;
+    height: 4px;
+    background-color:blueviolet;
+    margin: auto;
+}
+.parent-home  h2{
+    padding-top: 20px;
+    text-align: center;
+    color: aliceblue;
+   font-style: italic;
+   font-size: 40px;
+   /* /////////////////////////////////////////////////////////////////////////////////////// */
+}.img1{
+    float: left;
+    position: relative;
+    width: 350px;
+    height: 250px;
+    background-image: url(../imegas/WhatsApp\ Image\ 2026-03-10\ at\ 10.51.25\ PM.jpeg\ 2.jpeg);
+    background-size: cover;
+    margin-left:130px;
+    margin-top: 15px;
+}
+.continar9{
+    width: 90%;
+    margin: auto;
+}
+.overflow{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    visibility: hidden;
+}
+.img1:hover  .overflow{
+    visibility: visible;
+    background-color: rgb(0, 0, 0,0.7);
+}
+.parentss{
+    width: 100%;
+    height:100%;
+}
+.parentss  h2{
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 50px;
+    margin-bottom: -20px;
+    color:rgb(255, 255, 255) ;
+
+}
+.img1:hover  h2{
+    color: rgb(255, 255, 255);
+}
+.parentss  p{
+color: aliceblue;
+margin-top: 30px;
+text-align: center;
+}
+.img1:hover  p{
+    color: rgb(255, 255, 255);
+}
+.icons{
+   margin-left: 130px;
+    width: 40px;
+    height: 40px;
+    background-color: rgb(240, 255, 240);
+    margin-top: 50px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img1:hover  .icons{
+    background-color: blueviolet;
+}
+.icons  .i5{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img1:hover  .icons  .i5{
+    color: aliceblue;
+    transition: 0.5s;
+}
+.icons2{
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    margin-top: -40px;
+    margin-left: 180px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img1:hover  .icons2{
+    background-color: blueviolet;
+}
+.icons2  .i6{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img1:hover  .icons2  .i6{
+    color: aliceblue;
+    transition: 0.5s;
+}
+/* ////////////////////////////////////////////////////////////////////////////////////////////// */
+.img2{
+    float: left;
+    position: relative;
+    width: 350px;
+    height: 250px;
+    background-image: url(../imegas/WhatsApp\ Image\ 2026-03-10\ at\ 10.51.25\ PM.jpeg\ 6.jpeg);
+    background-size: cover;
+    margin-left:80px;
+    margin-top: 15px;
+}
+.overflow{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+    visibility: hidden;
+}
+.img2:hover  .overflow{
+    visibility: visible;
+    background-color:rgb(0, 0, 0,0.7);
+}
+.parentss{
+    width: 100%;
+    height:100%;
+}
+.parentss  h2{
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 70px;
+}
+.img2:hover  h2{
+    color:blueviolet;
+    transition: 1s;
+}
+.parentss  p{
+color: aliceblue;
+margin-top: 30px;
+}
+.img2:hover  p{
+    color:blueviolet;
+    transition: 1s;
+}
+.icons{
+   margin-left: 130px;
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    margin-top: 50px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img2:hover  .icons{
+    background-color: blueviolet;
+}
+.icons  .i5{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img2:hover  .icons  .i5{
+    color: aliceblue;
+    transition: 0.5s;
+}
+.icons2{
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    margin-top: -40px;
+    margin-left: 180px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img2:hover  .icons2{
+    background-color: blueviolet;
+}
+.icons2  .i6{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img2:hover  .icons2  .i6{
+    color: aliceblue;
+    transition: 0.5s;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////// */
+.img3{
+    float: left;
+    position: relative;
+    width: 350px;
+    height: 250px;
+    background-image: url(../imegas/WhatsApp\ Image\ 2026-03-10\ at\ 10.51.25\ PM.jpeg\ 7.jpeg);
+    background-size: cover;
+    margin-left:80px;
+    margin-top: 15px;
+}
+.overflow{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    visibility: hidden;
+}
+.img3:hover  .overflow{
+    visibility: visible;
+    background-color: rgb(0, 0, 0,0.7);
+}
+.parentss{
+    width: 100%;
+    height:100%;
+}
+.parentss  h2{
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 70px;
+}
+.img3:hover  h2{
+    color:blueviolet;
+    transition: 1s;
+}
+.parentss  p{
+color: aliceblue;
+margin-top: 30px;
+}
+.img3:hover  p{
+    color:blueviolet;
+    transition: 1s;
+}
+.icons{
+   margin-left: 130px;
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    margin-top: 50px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img3:hover  .icons{
+    background-color: blueviolet;
+}
+.icons  .i5{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img3:hover  .icons  .i5{
+    color: aliceblue;
+    transition: 0.5s;
+}
+.icons2{
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    margin-top: -40px;
+    margin-left: 180px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img3:hover  .icons2{
+    background-color: blueviolet;
+}
+.icons2  .i6{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img3:hover  .icons2  .i6{
+    color: aliceblue;
+    transition: 0.5s;
+}
+/* ////////////////////////////////////////////////////////////////////////// */
+.img4{
+    float: left;
+    position: relative;
+    width: 350px;
+    height: 250px;
+    background-image: url(../imegas/WhatsApp\ Image\ 2026-03-10\ at\ 10.51.26\ PM.jpeg\ 10.jpeg);
+    background-size: cover;
+    margin-left:80px;
+    margin-top: 15px;
+}
+.overflow{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    visibility: hidden;
+}
+.img4:hover  .overflow{
+    visibility: visible;
+    background-color: rgb(0, 0, 0,0.7);
+}
+.parent{
+    width: 100%;
+    height:100%;
+}
+.parent  h2{
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 70px;
+}
+.img4:hover  h2{
+    color: blueviolet;
+    transition: 1s;
+}
+.parent  p{
+color: aliceblue;
+margin-top: 30px;
+}
+.img4:hover  p{
+    color: blueviolet;
+    transition: 1s;
+}
+.icons{
+   margin-left: 130px;
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    margin-top: 50px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img4:hover  .icons{
+    background-color: blueviolet;
+}
+.icons  .i5{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img4:hover  .icons  .i5{
+    color: aliceblue;
+    transition: 0.5s;
+}
+.icons2{
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    margin-top: -40px;
+    margin-left: 180px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img4:hover  .icons2{
+    background-color: blueviolet;
+}
+.icons2  .i6{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img4:hover  .icons2  .i6{
+    color: aliceblue;
+    transition: 0.5s;
+}
+/* ///////////////////////////////////////////////////////////////////////////////////////////// */
+.img5{
+    float: left;
+    position: relative;
+    width: 350px;
+    height: 250px;
+    background-image: url(../imegas/WhatsApp\ Image\ 2026-03-10\ at\ 10.51.25\ PM.jpeg\ 8.jpeg);
+    background-size: cover;
+    margin-left:80px;
+    margin-top: 15px;
+}
+.overflow{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    visibility: hidden;
+}
+.img5:hover  .overflow{
+    visibility: visible;
+    background-color: rgb(0, 0, 0,0.7);
+}
+.parent{
+    width: 100%;
+    height:100%;
+}
+.parent  h2{
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 70px;
+}
+.img5:hover  h2{
+    color: blueviolet;
+    transition: 1s;
+}
+.parent  p{
+color: aliceblue;
+margin-top: 30px;
+}
+.img5:hover  p{
+    color: blueviolet;
+    transition: 1s;
+}
+.icons{
+   margin-left: 130px;
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    margin-top: 50px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img5:hover  .icons{
+    background-color: blueviolet;
+}
+.icons  .i5{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img5:hover  .icons  .i5{
+    color: aliceblue;
+    transition: 0.5s;
+}
+.icons2{
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    margin-top: -40px;
+    margin-left: 180px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img5:hover  .icons2{
+    background-color: blueviolet;
+}
+.icons2  .i6{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img5:hover  .icons2  .i6{
+    color: aliceblue;
+    transition: 0.5s;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.img1{
+    float: left;
+    position: relative;
+    width: 350px;
+    height: 250px;
+    background-image: url(../imegas/WhatsApp\ Image\ 2026-03-10\ at\ 10.51.25\ PM.jpeg\ 2.jpeg);
+    background-size: cover;
+    margin-left:80px;
+     margin-top: 15px;
+}
+.overflow{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    visibility: hidden;
+}
+.img1:hover  .overflow{
+    visibility: visible;
+}
+.parent{
+    width: 100%;
+    height:100%;
+}
+.parent  h2{
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top:150px;
+    margin-left: -40px;
+}
+.img1:hover  h2{
+    color: blueviolet;
+    transition: 1s;
+}
+.parent  p{
+color: aliceblue;
+margin-top: 30px;
+}
+.img1:hover  p{
+    color: blueviolet;
+    transition: 1s;
+}
+.icons{
+   margin-left: 130px;
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    margin-top: 50px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img1:hover  .icons{
+    background-color: blueviolet;
+}
+.icons  .i5{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img1:hover  .icons  .i5{
+    color: aliceblue;
+    transition: 0.5s;
+}
+.icons2{
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    margin-top: -40px;
+    margin-left: 180px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.img1:hover  .icons2{
+    background-color: blueviolet;
+}
+.icons2  .i6{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7px;
+}
+.img1:hover  .icons2  .i6{
+    color: aliceblue;
+    transition: 0.5s;
+} 
+/* / secion4/////////////////////////////////////////////////////////////////////////// */
+.home3{
+    overflow: auto;
+    width: 100%;
+    height: 100vh;
+    background-color:#ffffff
+}
+.home3  h2{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding-top: 50px;
+    font-size: 40px;
+    font-weight: bold;
+    font-style: italic;
+}
+.home3  p{
+    margin: auto;
+    width: 150px;
+    height:2px;
+    background-color: rgb(0, 0, 0);
+}
+.continar2{
+    width: 80%;
+    margin: auto;
+}
+.up{
+  
+}
+/* ////////////////////////////////////////////////////////////////////////////// */
+.offer{
+    float: left;
+    position: relative;
+    margin-left: 50px;
+    margin-top: 20px;
+    width: 350px;
+    height: 250px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 12px;
+    border: 1px solid blueviolet;
+    position: relative;
+}
+.offer-parent{
+    position: absolute;
+    z-index: 4;
+}
+.offer-parent  .i9{
+    margin-left:10px;
+    font-size: 40px;
+    margin-top: 20px;
+    color: blueviolet;
+}
+.parent  h2{
+    color: rgb(2, 8, 14);
+    padding-left:10px;
+    margin-top: -100px;
+    line-height: 40px;
+    text-transform: capitalize;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+}
+.parent  .qn{
+margin-left: -60px;
+}
+.parent  .kl{
+margin-left: -170px;
+}
+.parent  h4{
+    color: rgb(117, 117, 117);
+    text-align: center;
+    margin-top: -20px;
+    margin-left: 58px;
+    line-height: 20px;
+}
+.parent .pp{
+    line-height: 50px;
+    margin-left:1px;
+}
+.parent .ll{
+    margin-left:-41px;
+}
+.offer::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: blueviolet;
+}
+.offer:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+    background-color: rgb(138, 43, 226);
+    opacity: 0.8;
+}
+.offer:hover   .i9  {
+    color: #ffffff;
+    transition: 1.5s;
+}
+.offer:hover   .parent  h2  {
+    color: #ffffff;
+    transition: 2s;
+}
+.offer:hover   .parent  h4  {
+    color: #000000;
+    transition: 2s;
+}
+/* // choose/////////////////////////////////////////////////////////////////////////////// */
+.choose{
+    float:left;
+    width: 50%;
+    height: 500px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 200px;
+}
+.big{
+ overflow: auto;
+}
+.choose  h2{
+    padding-left: 50px;
+    margin-left: 50px;
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.choose  p{
+    color: #545454;
+    padding-left: 100px;
+    margin-top: 50px;
+    font-size: 15px;
+    line-height:15px;
+}
+.choose-ol{
+    color: #ffffff;
+    padding-left: 120px;
+    margin-top: 50px;
+} 
+.li1{
+    color: #8a8a8a;
+    font-size: 20px;
+    line-height: 60px;
+}
+.li2{
+    color: #8a8a8a;
+    font-size: 20px;
+    line-height: 60px;
+}
+.li3{
+    color: #8a8a8a;
+    font-size: 20px;
+    line-height: 60px;
+}
+.li4{
+    color: #8a8a8a;
+    font-size: 20px;
+    line-height: 60px;
+}
+
+.line{
+    width:80px;
+    height: 3px;
+    background-color: blueviolet;
+    margin-left:95px;
+    border-radius: 5px;
+}
+.photo{
+    float:right;
+    width: 25%;
+    height: 580px;
+    /* background-color: blue; */
+    background-image: url(../imegas/1560206.jpg\ 333333333333333333333333333333333333333333333333333333.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 120px;
+    margin-right:120px ;
+}
+.polt{
+    float: right;
+    margin-top: 700px;
+    margin-right: -180px;
+}
+.polt  li{
+    margin-left: 20px;
+    font-size: 40px;
+    color: blueviolet;
+}
+.polt2{
+    float: right;
+    margin-top: 700px;
+    margin-right: -210px;
+    background-color: #000000;
+}
+.polt2   .klk{
+    margin: auto;
+}
+.polt2  li{
+    margin-left: 20px;
+    font-size: 40px;
+    color: rgb(197, 190, 201);
+}
+.polt3{
+    float: right;
+    margin-top: 700px;
+    margin-right: -240px;
+    background-color: #000000;
+}
+.polt3  .mnm{
+    margin: auto;
+}
+.polt3  li{
+    margin-left: 20px;
+    font-size: 40px;
+    color: rgb(197, 190, 201);
+}
+.polt2:hover  .klk{
+    color: blueviolet;
+}
+.polt3:hover  .mnm{
+    color: blueviolet;
+}
+/* secion5///////////////////////////////////////////////////////////////////////////////////////// */
+.pop{
+    margin-top: 100px;
+    width: 100%;
+    height: 400px;
+     background-image: url(../imegas/55555555555555555555555555555555555555555555555555555555555555555555555.jpg);
+    background-size: cover;
+     background-attachment: fixed; 
+    background-color: black;
+    text-align: center;
+}
+.continar5{
+    width: 80%;
+    margin: auto;
+}
+.up2{
+    overflow: auto;
+}
+.people{
+    float: left;
+    width: 150px;
+    height: 400px;
+    margin-left: 10%;
+}
+.people  .io{
+ color: #fb05ff;
+ margin-top: 150px;
+ font-size: 30px;
+}
+.people  h2{
+    margin-top: 20px;
+    color: azure;
+}
+.people  h3{
+    color: #ffffff;
+}
+/* ///////////////////////////////////////////////////////////////// */
+.people2{
+    float: left;
+    width: 150px;
+    height: 400px;
+    margin-left: 10%;
+}
+.people2  .io{
+ color: #fb05ff;
+ margin-top: 150px;
+ font-size: 30px;
+}
+.people2  h2{
+    margin-top: 20px;
+    color: azure;
+}
+.people2  h3{
+    color: #ffffff;
+}
+/* ///////////////////////////////////////////////////////////////////////// */
+.people3{
+    float: left;
+    width: 150px;
+    height: 400px;
+    margin-left: 10%;
+}
+.people3  .io{
+ color: #fb05ff;
+ margin-top: 150px;
+ font-size: 30px;
+}
+.people3  h2{
+    margin-top: 20px;
+    color: azure;
+}
+.people3  h3{
+    color: #ffffff;
+}
+/* ///////////////////////////////////////////////////////// */
+.people4{
+    float: left;
+    width: 150px;
+    height: 400px;
+    margin-left: 10%;
+}
+.people4  .io{
+ color: #fb05ff;
+ margin-top: 150px;
+ font-size: 30px;
+}
+.people4  h2{
+    margin-top: 20px;
+    color: azure;
+}
+.people4  h3{
+    color: #ffffff;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////////////// */
+.titel1{
+    margin-top: 100px;
+    text-align: center;
+    font-size: 40px;
+    color: rgb(0, 0, 0);
+ }
+ .p1{
+    width: 110px;
+    height: 5px;
+    background-color: blueviolet;
+    margin: auto;
+ }
+ /* /////////////////////////////////// */
+ .continar11{
+    width: 90%;
+    height: 8%;
+    margin: auto;
+ }
+ .d1{
+    position: relative;
+    width: 350px;
+    height: 450px;
+    border: 2px blueviolet solid ;
+    border-radius: 8px;
+    text-align: center;
+    float: left;
+    margin-left: 80px;
+    margin-top:20px;
+    margin-top:70px;
+    
+ }
+.parent99{
+    position: absolute;
+    z-index: 3;
+    margin-left: 70px;
+ }
+ .titel2{
+    text-align: center;
+    padding-top: 30px;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(0, 0, 0);
+ }
+ .d2{
+    width: 120px;
+    height: 120px;
+    /* background-color: rgb(237, 242, 242); */
+     border: 2px blueviolet solid ;
+    border-radius: 8px;
+    margin: auto;
+    text-align: center;
+    border-radius: 180px ;
+ }
+ .span1{
+    font-size: 40px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+
+ }
+ .span2{
+    font-size: 20px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+ }
+ .d1  .p2{
+    color: #000000;
+    font-size:20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 40px;
+ }
+ .d1  .p3{
+     color: #000000;
+    font-size:20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 40px;
+ }
+ .d1  .p4{
+     color: #000000;
+    font-size:20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 40px;
+ }
+  .button-d1{
+    width: 200px;
+    height: 30px;
+    color: rgb(0, 0, 0);
+    background-color:white;
+    border: 2px blueviolet solid;
+    border-radius: 10px;
+    margin-top: -30px;
+    margin-left: -4px;
+    cursor: pointer;
+ }
+ .d1::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(138, 43, 226);
+    opacity: 0.4;
+ }
+ .d1:hover::after{
+    width: 100%;
+    height:100%;
+    transition: 1.7s;
+ }
+ .d1:hover  .d2  .span1{
+    color: rgb(0, 0, 0);
+    transition: 1.5s;
+ }
+ .d1:hover  .d2  .span2{
+    color: rgb(0, 0, 0);
+    transition: 1.5s;
+ }
+.upper{
+    width: 100%;
+    height:8%;
+}
+.d1:hover  .d2   .span1{
+    color: #ffffff;
+}
+.d1:hover  .d2   .span2{
+    color: #ffffff;
+}
+ /* //// taple////////////////////////////////////////////////////////////////////////// */
+ .pin{
+    overflow: auto;
+    width: 100%;
+    height: 400px;
+    /* background-color: #000000; */
+    background-image: url(../imegas/0000000000000000000000000000000000000000000000000000000000000000000000000000000.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+ }
+ .man{
+    float: left;
+    position: relative;
+    margin-left: 150px;
+    width: 300px;
+    height: 100%;
+ }
+ .soor{
+    margin-top:-70px;
+    position: absolute;
+    width: 100px;
+    height: 100px;
+ background-image: url(../imegas/محمد\ نصر\ الدين.jpg);
+    background-size: cover;
+    border-radius: 50%;
+ }
+ .man  h2{
+    text-align: center;
+    padding-top: 130px;
+    margin-left: 70px;
+    color: #ffffff;
+ }
+ .man  p{
+    text-align: center;
+     margin-left: 50px;
+     color:#ffffff
+ }
+ .man  .p2{
+    color: #969296;
+    padding-top:40px;
+    margin-left: -8px;
+ }
+ /* ////////////////////////////////// */
+.dod{
+    margin-left:300px;
+}
+.dod   .soor{
+    background-image: url(../imegas/سيده.jpg);
+}
+/* ///////////////////////////////////////////////////////////////// */
+.team1{
+    text-align: center;
+    margin-top: 80px;
+    font-size:40px ;
+}
+.line2{
+    margin:auto;
+    width: 90px;
+    height: 3px;
+    background-color: blueviolet
+}
+.continar15{
+    width:80%;
+    margin: auto;
+    margin-top:100px; 
+}
+.team-parent{
+    overflow:hidden;
+}
+.team-item{
+    float: left;
+    width:30%;
+    background-color: #cec7c7;
+    padding: 18px 12px;
+    text-align: center;
+
+
+    position: relative;
+}
+.team-item2{
+    margin: 0px 5%;
+}
+.team-img{
+    width: 90%;
+    margin: auto;
+    position: relative;
+}
+.team-img  img{
+    width: 100%;
+}
+.overlay{
+    position: absolute;
+    background-color:rgb(0, 0, 0,0.4);
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    visibility: hidden;
+}
+.team-item:hover  .overlay{
+    visibility: visible;
+}
+.overlay  a{
+    display: block;
+    width: 40px;
+    height: 40px;
+    background-color:blueviolet;
+    color: #ffffff;
+    font-size:20px;
+    margin-left: auto;
+}
+.overlay  a  i{
+    line-height: 40px;
+}
+.team-info-title{
+    text-transform:capitalize;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 10px 0px;
+}
+.team-info-p{
+    color: rgb(63, 63, 63);
+    text-transform: uppercase;
+}
+.team-item:hover  .team-info-title{
+    color: #ffffff;
+    transition: 1s;
+}
+.team-item:hover  .team-info-p{
+    color:blueviolet;
+    transition: 1s;
+}
+.team-item::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(138, 43, 226);
+    transition: 1.5s;
+    opacity: 0.5;
+}
+.team-item:hover::after{
+    width:100%;
+    height:100%
+}
+/* //////////////////////////////////////////////////////////////////////////// */
+.recent-title{
+    margin-top: 300px;
+    text-align: center;
+    font-size:40px ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-transform: capitalize;
+}
+.recent-line{
+    margin: auto;
+    width: 100px;
+    height: 3px;
+    background-color:blueviolet;
+}
+/* ////////////////////////////////////////////////// */
+.continar80{
+    width: 80%;
+    margin: auto;
+}
+.pparent{
+  overflow: hidden;
+}
+.recent-item{
+    margin-left: -50px;
+    float: left;
+    position: relative;
+    width:400px;
+    height:650px;
+    border: 2px blueviolet solid;
+    border-radius:12px;
+    position: relative;
+}
+.yuyu{
+    margin-left:35px;
+}
+.gg{
+    margin-left: 30px;
+}
+.recent-img{
+    position: absolute;
+    z-index: 4;
+    text-align: center;
+}
+.recent-img  img{
+    width: 80%;
+    margin-top: 25px;
+    border-radius:18px;
+}
+.recent-icons{
+    margin-top: 19px;
+    margin-left: -60px;
+    text-align: center;
+}
+.recent-icons  i{
+    color: blueviolet;
+    margin-left:40px;
+    font-size: 20px;
+}
+.recent-icons .kk-icon{
+    margin-right: -20px;
+    color:blueviolet;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.recent-icons .vv-icon{
+    color:blueviolet;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.recent-icons .zz-icon{
+    color:blueviolet;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.recent-item  h2{
+    text-align: center;
+    margin-top: 19px ;
+    text-transform: capitalize;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 22px;
+}
+.recent-item  p{
+    text-align: center;
+    color: rgb(165, 161, 161);
+    padding-left: 14px;
+    margin-top: 19px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.recent-item  button{
+    margin-left:10px;
+    margin-top: 25px;
+    font-size: 16px;
+    color: blueviolet;
+    border: 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    cursor: pointer;
+    background-color:#ffffff
+}
+.recent-item::after{
+    content: "";
+    position: absolute;
+    width:100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: blueviolet;
+    opacity: 0.5;
+}
+.recent-item:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1.5s;
+}
+.recent-item:hover   .recent-icons  .kk{
+    color:blue;
+    transition: 1.5s;
+}
+.recent-item:hover   .recent-icons  .kk-icon{
+    color: rgb(255, 255, 255);
+    transition: 1.5s;
+}
+/* //////// */
+.recent-item:hover   .recent-icons  .vv{
+    color: blue;
+    transition: 1.5s;
+}
+.recent-item:hover   .recent-icons  .vv-icon{
+    color: rgb(255, 255, 255);
+    transition: 1.5s;
+}
+/* ////////////// */
+.recent-item:hover   .recent-icons  .zz{
+     color: blue;
+    transition: 1.5s;
+}
+.recent-item:hover   .recent-icons  .zz-icon{
+    color: rgb(255, 255, 255);
+    transition: 1.5s;
+}
+.recent-item:hover h2{
+    color: #ffffff;
+    transition: 1.5s;
+}
+.recent-item:hover p{
+    color: #000000;
+    transition: 1.5s;
+}
+.recent-item:hover button{
+    color: #000000;
+    transition: 1.5s;
+    background-color:rgb(138, 43, 226, 0);
+}
+/* //////////////////////////////////////////////////////////////// */
+.jok{
+    margin-top: 700px;
+    width:100%;
+    height: 350px;
+    background-color: rgb(138, 43, 226,0.6);
+}
+.jok-img{
+    text-align: center;
+}
+.jok-img  img{
+    margin-top: 19px;
+    border-radius: 12px;
+}
+.jok-icons{
+    text-align: center;
+    margin-top: 9px;
+    margin-left: 41%;
+}
+.icon-pp{
+    float: left;
+    width: 40px;
+    height: 40px;
+    background-color:blueviolet;
+    border-radius: 50%;
+    margin-left: 6px;
+}
+.icon-pp  .pp{
+    color: #ffffff;
+    padding-top: 20%;
+    font-size: 20px;
+}.icon-pp:hover{
+    background-color: rgb(138, 43, 226,0.3);
+}
+.jok  p{
+    color: #ffffff;
+    margin-top: 60px;
+    margin-left: 45%;
+}
